@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>CSTbook Premium Header</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #e4e6eb;
+}
+
+/* ===== Header ===== */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 15px 50px;
+    background: rgba(32,34,37,0.95);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    position: relative;
+}
+
+/* ===== Logo ===== */
+.logo {
+    display: flex;
+    align-items: center;
+}
+.logo img {
+    width: 60px;
+    height: 60px;
+    margin-right: 15px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,200,255,0.7);
+}
+.logo h1 {
+    font-size: 28px;
+    margin: 0;
+    font-weight: 700;
+    background: linear-gradient(90deg, #00d4ff, #4facfe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    user-select: none;
+}
+
+/* ===== Center Icons ===== */
+.nav {
+    display: flex;
+    gap: 50px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.icon-wrapper {
+    position: relative;
+    display: inline-block;
+}
+.icon-wrapper img {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    transition: transform 0.3s, filter 0.3s;
+    filter: brightness(0) saturate(100%) invert(57%) sepia(0%) saturate(0%) hue-rotate(174deg) brightness(57%) contrast(89%);
+}
+.icon-wrapper img:hover {
+    transform: scale(1.2);
+    filter: brightness(0) saturate(100%) invert(67%) sepia(87%) saturate(2972%) hue-rotate(179deg) brightness(102%) contrast(105%);
+}
+
+/* Tooltip */
+.tooltip {
+    visibility: hidden;
+    width: max-content;
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    border-radius: 5px;
+    padding: 5px 8px;
+    position: absolute;
+    bottom: -35px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 14px;
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.3s;
+    z-index: 10;
+}
+.icon-wrapper:hover .tooltip {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* ===== Profile ===== */
+.profile {
+    background: rgba(255,255,255,0.05);
+    margin: 25px auto;
+    padding: 30px;
+    width: 80%;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.6);
+    text-align: center;
+}
+.profile img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #00d4ff;
+    box-shadow: 0 0 20px rgba(0,200,255,0.7);
+}
+.profile h2 {
+    margin: 15px 0 5px;
+    font-size: 26px;
+}
+.profile p {
+    color: #b0b3b8;
+    font-size: 16px;
+}
+
+/* ===== Feed ===== */
+.feed {
+    width: 80%;
+    margin: 0 auto 50px;
+}
+.post {
+    background: rgba(255,255,255,0.07);
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease;
+}
+.post:hover {
+    transform: translateY(-5px);
+}
+.post h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    color: #00d4ff;
+}
+.post p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #dcdcdc;
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+    <div class="logo">
+        <img src="logo.png" alt="Logo">
+        <h1>CSTbook</h1>
+    </div>
+
+    <div class="nav">
+        <div class="icon-wrapper">
+            <img src="icon/h.png" alt="Home">
+            <span class="tooltip">Home</span>
+        </div>
+        <div class="icon-wrapper">
+            <img src="icon/f.png" alt="Friend">
+            <span class="tooltip">Friends</span>
+        </div>
+        <div class="icon-wrapper">
+            <img src="icon/n.png" alt="Notification">
+            <span class="tooltip">Notifications</span>
+        </div>
+        <div class="icon-wrapper">
+            <img src="icon/s.png" alt="Settings">
+            <span class="tooltip">Settings</span>
+        </div>
+        <div class="icon-wrapper">
+            <img src="icon/p.png" alt="Profile">
+            <span class="tooltip">Profile</span>
+        </div>
+    </div>
+</div>
+
+<div class="profile">
+    <img src="logo.png" alt="Profile">
+    <h2>আমার প্রোফাইল</h2>
+    <p>প্রিমিয়াম লুকের CSTbook অ্যাকাউন্ট ✨</p>
+</div>
+
+
+</body>
+</html>
